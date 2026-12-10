@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.ColorAdjust?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="1024.0" prefWidth="1440.0" styleClass="fondo" stylesheets="@padelinho.css" xmlns="http://javafx.com/javafx/25.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.padelinho.controlador.UsuariosController">
+    <children>
+      <VBox prefWidth="320.0" spacing="18.0" styleClass="sidebar" AnchorPane.bottomAnchor="72.0" AnchorPane.leftAnchor="32.0" AnchorPane.topAnchor="72.0">
+         <padding>
+            <Insets bottom="27.0" left="19.0" right="19.0" top="27.0" />
+         </padding>
+         <children>
+            <ImageView fitHeight="160.0" fitWidth="246.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../images/Logo%20PADELINHO.png" />
+               </image>
+            </ImageView>
+            <Label alignment="CENTER" lineSpacing="10.0" prefHeight="106.0" prefWidth="280.0" styleClass="brand-sidebar" text="PADELINIHO CLUB" textAlignment="CENTER" />
+            <Region prefHeight="1.0" prefWidth="280.0" styleClass="separador" />
+            <VBox prefWidth="280.0" spacing="10.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#botonCalendario" prefHeight="52.0" prefWidth="280.0" styleClass="boton-menu" text="Calendario">
+                     <graphic>
+                        <ImageView fitHeight="35.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../../images/calendario.png" />
+                           </image>
+                           <effect>
+                              <ColorAdjust brightness="1.0" />
+                           </effect>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Button mnemonicParsing="false" onAction="#botonHistorial" prefHeight="52.0" prefWidth="280.0" styleClass="boton-menu" text="Historial">
+                     <graphic>
+                        <ImageView fitHeight="35.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../../images/historial-de-pedidos.png" />
+                           </image>
+                           <effect>
+                              <ColorAdjust brightness="1.0" />
+                           </effect>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Button fx:id="btnUsuarios" mnemonicParsing="false" onAction="#botonUsuario" prefHeight="52.0" prefWidth="280.0" styleClass="boton-menu,  boton-menu-activo" text="Usuarios">
+                     <graphic>
+                        <ImageView fitHeight="35.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../../images/grupo.png" />
+                           </image>
+                           <effect>
+                              <ColorAdjust brightness="1.0" />
+                           </effect>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Button fx:id="btnReservas" mnemonicParsing="false" onAction="#botonReservas" prefHeight="52.0" prefWidth="280.0" styleClass="boton-menu" text="Reservas">
+                     <graphic>
+                        <ImageView fitHeight="35.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../../images/cita.png" />
+                           </image>
+                           <effect>
+                              <ColorAdjust brightness="1.0" />
+                           </effect>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Button fx:id="btnPistas" mnemonicParsing="false" onAction="#botonPistas" prefHeight="52.0" prefWidth="280.0" styleClass="boton-menu" text="Pistas">
+                     <graphic>
+                        <ImageView fitHeight="35.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../../images/corte.png" />
+                           </image>
+                           <effect>
+                              <ColorAdjust brightness="1.0" />
+                           </effect>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+               </children>
+            </VBox>
+            <Region VBox.vgrow="ALWAYS" />
+            <Button mnemonicParsing="false" onAction="#botonCerrarSesion" prefHeight="52.0" prefWidth="280.0" styleClass="boton-cerrar" text="Cerrar Sesion" />
+         </children>
+      </VBox>
+
+        <AnchorPane styleClass="panel" AnchorPane.bottomAnchor="72.0" AnchorPane.leftAnchor="384.0" AnchorPane.rightAnchor="32.0" AnchorPane.topAnchor="72.0">
+            <children>
+                <AnchorPane prefHeight="106.0" styleClass="cabecera" AnchorPane.leftAnchor="24.0" AnchorPane.rightAnchor="24.0" AnchorPane.topAnchor="24.0">
+                    <children>
+                        <Label alignment="CENTER_LEFT" layoutX="28.0" layoutY="21.0" prefHeight="56.0" prefWidth="820.0" text="GESTIÓN DE USUARIOS" textFill="#EFFFFF">
+                            <font>
+                                <Font name="Holtwood One SC Regular" size="28.0" />
+                            </font>
+                        </Label>
+                    </children>
+                </AnchorPane>
+
+                <AnchorPane styleClass="cuerpo" AnchorPane.bottomAnchor="24.0" AnchorPane.leftAnchor="24.0" AnchorPane.rightAnchor="24.0" AnchorPane.topAnchor="154.0">
+                    <children>
+                        <Label layoutX="24.0" layoutY="24.0" prefHeight="40.0" styleClass="titulo-seccion" text="USUARIOS" />
+                        <TextField fx:id="buscadorUsuarios" accessibleText="Buscar por nombre o DNI" layoutY="25.0" prefHeight="38.0" prefWidth="260.0" promptText="Buscar por nombre o DNI" AnchorPane.rightAnchor="24.0" />
+
+                        <Label layoutX="36.0" layoutY="72.0" prefHeight="28.0" prefWidth="180.0" styleClass="etiqueta-columna" text="Nombre" />
+
+                        <Label layoutX="231.0" layoutY="72.0" prefHeight="28.0" prefWidth="120.0" styleClass="etiqueta-columna" text="Dni" />
+
+                        <Label layoutX="366.0" layoutY="72.0" prefHeight="28.0" prefWidth="100.0" styleClass="etiqueta-columna" text="Teléfono" />
+
+                        <Label layoutX="481.0" layoutY="72.0" prefHeight="28.0" prefWidth="100.0" styleClass="etiqueta-columna" text="Estado" />
+
+                        <Label layoutX="616.0" layoutY="72.0" prefHeight="28.0" prefWidth="100.0" styleClass="etiqueta-columna" text="Acciones" />
+
+                        <ScrollPane hbarPolicy="NEVER" styleClass="scroll-transparente" vbarPolicy="AS_NEEDED" AnchorPane.bottomAnchor="24.0" AnchorPane.leftAnchor="24.0" AnchorPane.rightAnchor="24.0" AnchorPane.topAnchor="108.0">
+                            <content>
+                                <VBox fx:id="filasUsuarios" spacing="8.0" />
+                            </content>
+                        </ScrollPane>
+                    </children>
+                </AnchorPane>
+            </children>
+        </AnchorPane>
+    </children>
+</AnchorPane>

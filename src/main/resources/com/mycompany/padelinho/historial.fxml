@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.ColorAdjust?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="1024.0" prefWidth="1440.0" styleClass="fondo" stylesheets="@padelinho.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.padelinho.controlador.HistorialController">
+    <children>
+        <VBox prefWidth="320.0" spacing="18.0" styleClass="sidebar" AnchorPane.bottomAnchor="72.0" AnchorPane.leftAnchor="32.0" AnchorPane.topAnchor="72.0">
+            <padding>
+                <Insets bottom="27.0" left="19.0" right="19.0" top="27.0" />
+            </padding>
+            <children>
+                <ImageView fitHeight="160.0" fitWidth="246.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../../../images/Logo%20PADELINHO.png" />
+                    </image>
+                </ImageView>
+                <Label alignment="CENTER" lineSpacing="10.0" prefHeight="106.0" prefWidth="280.0" styleClass="brand-sidebar" text="PADELINIHO CLUB" textAlignment="CENTER" />
+                <Region prefHeight="1.0" prefWidth="280.0" styleClass="separador" />
+                <VBox prefWidth="280.0" spacing="10.0">
+                    <children>
+                        <Button mnemonicParsing="false" onAction="#botonCalendario" prefHeight="52.0" prefWidth="280.0" styleClass="boton-menu" text="Calendario">
+                            <graphic>
+                                <ImageView fitHeight="35.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                                    <image>
+                                        <Image url="@../../../images/calendario.png" />
+                                    </image>
+                                    <effect>
+                                        <ColorAdjust brightness="1.0" />
+                                    </effect>
+                                </ImageView>
+                            </graphic>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#botonHistorial" prefHeight="52.0" prefWidth="280.0" styleClass="boton-menu, boton-menu-activo" text="Historial">
+                            <graphic>
+                                <ImageView fitHeight="35.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                                    <image>
+                                        <Image url="@../../../images/historial-de-pedidos.png" />
+                                    </image>
+                                    <effect>
+                                        <ColorAdjust brightness="1.0" />
+                                    </effect>
+                                </ImageView>
+                            </graphic>
+                        </Button>
+                        <Button fx:id="btnUsuarios" mnemonicParsing="false" onAction="#botonUsuario" prefHeight="52.0" prefWidth="280.0" styleClass="boton-menu" text="Usuarios">
+                            <graphic>
+                                <ImageView fitHeight="35.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                                    <image>
+                                        <Image url="@../../../images/grupo.png" />
+                                    </image>
+                                    <effect>
+                                        <ColorAdjust brightness="1.0" />
+                                    </effect>
+                                </ImageView>
+                            </graphic>
+                        </Button>
+                        <Button fx:id="btnReservas" mnemonicParsing="false" onAction="#botonReservas" prefHeight="52.0" prefWidth="280.0" styleClass="boton-menu" text="Reservas">
+                            <graphic>
+                                <ImageView fitHeight="35.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                                    <image>
+                                        <Image url="@../../../images/cita.png" />
+                                    </image>
+                                    <effect>
+                                        <ColorAdjust brightness="1.0" />
+                                    </effect>
+                                </ImageView>
+                            </graphic>
+                        </Button>
+                        <Button fx:id="btnPistas" mnemonicParsing="false" onAction="#botonPistas" prefHeight="52.0" prefWidth="280.0" styleClass="boton-menu" text="Pistas">
+                            <graphic>
+                                <ImageView fitHeight="35.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                                    <image>
+                                        <Image url="@../../../images/corte.png" />
+                                    </image>
+                                    <effect>
+                                        <ColorAdjust brightness="1.0" />
+                                    </effect>
+                                </ImageView>
+                            </graphic>
+                        </Button>
+                    </children>
+                </VBox>
+                <Region VBox.vgrow="ALWAYS" />
+                <Button mnemonicParsing="false" onAction="#botonCerrarSesion" prefHeight="52.0" prefWidth="280.0" styleClass="boton-cerrar" text="Cerrar Sesion" />
+            </children>
+        </VBox>
+        <VBox spacing="18.0" styleClass="panel" AnchorPane.bottomAnchor="72.0" AnchorPane.leftAnchor="384.0" AnchorPane.rightAnchor="32.0" AnchorPane.topAnchor="72.0">
+            <padding>
+                <Insets bottom="20.0" left="24.0" right="24.0" top="24.0" />
+            </padding>
+            <children>
+                <HBox alignment="CENTER_LEFT" prefHeight="106.0" prefWidth="884.0" spacing="12.0" styleClass="cabecera">
+                    <padding>
+                        <Insets left="28.0" right="24.0" />
+                    </padding>
+                    <children>
+                        <VBox alignment="CENTER_LEFT" spacing="5.0">
+                            <children>
+                                <Label text="HISTORIAL DE RESERVAS" textFill="#EFFFFF">
+                                    <font>
+                                        <Font name="Holtwood One SC Regular" size="25.0" />
+                                    </font>
+                                </Label>
+                                <Label fx:id="lblRolHbox1" textFill="#9CC7CB">
+                                    <font>
+                                        <Font name="Inter 18pt Regular" size="14.0" />
+                                    </font>
+                                </Label>
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+                <HBox alignment="CENTER_LEFT" prefHeight="42.0" spacing="10.0">
+                    <children>
+                        <Label text="Reservas" textFill="#EFFFFF">
+                            <font>
+                                <Font name="Arial Bold" size="18.0" />
+                            </font>
+                        </Label>
+                        <Label fx:id="lblRolHbox2" textFill="#9CC7CB">
+                            <font>
+                                <Font name="Arial" size="14.0" />
+                            </font>
+                        </Label>
+                    </children>
+                </HBox>
+                <!-- filtros: socio (solo el admin), fecha y pista -->
+                <HBox alignment="CENTER_LEFT" maxHeight="40.0" minHeight="40.0" prefHeight="40.0" spacing="12.0">
+                    <children>
+                        <HBox fx:id="cajaBuscar" alignment="CENTER_LEFT" spacing="10.0" style="-fx-background-color: #0A4651; -fx-background-radius: 6; -fx-border-color: #1E8388; -fx-border-width: 1; -fx-border-radius: 6;" HBox.hgrow="ALWAYS">
+                            <padding>
+                                <Insets left="12.0" right="12.0" />
+                            </padding>
+                            <children>
+                                <ImageView fitHeight="18.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true">
+                                    <image>
+                                        <Image url="@../../../images/lupa.png" />
+                                    </image>
+                                    <effect>
+                                        <ColorAdjust brightness="1.0" />
+                                    </effect>
+                                </ImageView>
+                                <TextField fx:id="txtBuscar" promptText="Buscar por socio" style="-fx-background-color: transparent; -fx-background-insets: 0; -fx-padding: 0; -fx-text-fill: #EFFFFF; -fx-prompt-text-fill: #AAC0C3; -fx-font-family: 'Inter'; -fx-font-size: 14px;" HBox.hgrow="ALWAYS" />
+                            </children>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" maxWidth="240.0" minWidth="240.0" prefWidth="240.0" spacing="10.0" style="-fx-background-color: #0A4651; -fx-background-radius: 6; -fx-border-color: #1E8388; -fx-border-width: 1; -fx-border-radius: 6;">
+                            <padding>
+                                <Insets left="12.0" right="12.0" />
+                            </padding>
+                            <children>
+                                <ImageView fitHeight="18.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true">
+                                    <image>
+                                        <Image url="@../../../images/calendario.png" />
+                                    </image>
+                                    <effect>
+                                        <ColorAdjust brightness="1.0" />
+                                    </effect>
+                                </ImageView>
+                                <DatePicker fx:id="dpFecha" maxWidth="1.7976931348623157E308" promptText="Fecha" styleClass="fecha-reservas" style="-fx-background-color: transparent; -fx-background-insets: 0; -fx-padding: 0; -fx-body-color: transparent; -fx-outer-border: transparent; -fx-inner-border: transparent; -fx-mark-color: #B6F3F6; -fx-mark-highlight-color: transparent;" HBox.hgrow="ALWAYS" />
+                            </children>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" maxWidth="200.0" minWidth="200.0" prefWidth="200.0" spacing="8.0" style="-fx-background-color: #0A4651; -fx-background-radius: 6; -fx-border-color: #1E8388; -fx-border-width: 1; -fx-border-radius: 6;">
+                            <padding>
+                                <Insets left="12.0" right="12.0" />
+                            </padding>
+                            <children>
+                                <Label style="-fx-font-family: 'Inter'; -fx-font-size: 13px;" text="Pista" textFill="#B6F3F6" />
+                                <ComboBox fx:id="cmbPista" maxWidth="1.7976931348623157E308" promptText="Todas" styleClass="filtro-reservas" style="-fx-background-color: transparent; -fx-background-insets: 0; -fx-padding: 0; -fx-body-color: transparent; -fx-outer-border: transparent; -fx-inner-border: transparent; -fx-mark-color: #B6F3F6; -fx-mark-highlight-color: transparent;" HBox.hgrow="ALWAYS" />
+                            </children>
+                        </HBox>
+                        <Button mnemonicParsing="false" onAction="#limpiarFiltros" style="-fx-background-color: transparent; -fx-text-fill: #7CF0F2; -fx-font-family: 'Inter'; -fx-font-weight: bold; -fx-font-size: 13px; -fx-cursor: hand;" text="Limpiar" />
+                    </children>
+                </HBox>
+                <VBox spacing="8.0" styleClass="cuerpo" VBox.vgrow="ALWAYS">
+                    <padding>
+                        <Insets bottom="12.0" left="12.0" right="12.0" top="12.0" />
+                    </padding>
+                    <children>
+                        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" styleClass="scroll-transparente" VBox.vgrow="ALWAYS">
+                            <content>
+                                <VBox fx:id="filasHistorial" spacing="8.0" />
+                            </content>
+                        </ScrollPane>
+                    </children>
+                </VBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

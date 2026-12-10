@@ -1,0 +1,929 @@
+.fondo {
+    -fx-background-color: linear-gradient(to right, #05080A 8%, #0B1A1E 56.72%, #0A2A2F 92%);
+}
+
+/* Menú de la izquierda*/
+.sidebar {
+    -fx-background-color: #0A191E;
+    -fx-background-radius: 28;
+    -fx-border-color: rgba(70,122,128,0.45);
+    -fx-border-width: 1;
+    -fx-border-radius: 28;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 28, 0, 0, 12);
+}
+
+.separador {
+    -fx-background-color: rgba(70,122,128,0.45);
+}
+
+/*Botones del menú*/
+.boton-menu {
+    -fx-background-color: #0D2328;
+    -fx-background-radius: 12;
+    -fx-background-insets: 0;
+    -fx-border-color: #395C62;
+    -fx-border-radius: 12;
+    -fx-text-fill: #E1EDED;
+    -fx-font-family: 'Inter';
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 14 16 14 16;
+    -fx-cursor: hand;
+}
+.boton-menu:hover {
+    -fx-background-color: #123036;
+    -fx-border-color: #1E8388;
+}
+
+/* Botón de la pestaña en la que estás */
+.boton-menu-activo {
+    -fx-background-color: #0A4651;
+    -fx-border-color: #1FD6E0;
+}
+.boton-menu-activo:hover {
+    -fx-background-color: #0C5360;
+}
+
+/* Botón rojo de cerrar sesión */
+.boton-cerrar {
+    -fx-background-color: #CC2629;
+    -fx-background-radius: 12;
+    -fx-background-insets: 0;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: 'Inter';
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 14 16 14 16;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(255,0,4,0.25), 20, 0, 5, 5);
+}
+.boton-cerrar:hover {
+    -fx-background-color: #E02F32;
+}
+
+/*Panel principal de la derecha*/
+.panel {
+    -fx-background-color: #0A4651;
+    -fx-background-radius: 12;
+    -fx-border-color: rgba(70,122,128,0.45);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+    -fx-effect: dropshadow(gaussian, #062D33, 28, 0, 0, 12);
+}
+
+.cabecera {
+    -fx-background-color: #0B2E33;
+    -fx-background-radius: 12;
+    -fx-border-color: #1E8388;
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+}
+
+/* Zona de contenido (tabla, lista, horario...) */
+.cuerpo {
+    -fx-background-color: #052A30;
+    -fx-background-radius: 12;
+    -fx-border-color: #1E8388;
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+}
+
+.titulo-seccion {
+    -fx-font-family: 'Inter';
+    -fx-font-weight: bold;
+    -fx-font-size: 24px;
+    -fx-text-fill: #EFFFFF;
+}
+.brand-sidebar {
+    -fx-text-fill: #EFFFFF;
+    -fx-font-family: 'Holtwood One SC';
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-wrap-text: true;
+    -fx-alignment: CENTER;
+    -fx-text-alignment: CENTER;
+}
+.etiqueta-columna {
+    -fx-font-family: 'Inter';
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-text-fill: #B6F3F6;
+}
+.texto-fila {
+    -fx-font-family: 'Inter';
+    -fx-font-size: 14px;
+    -fx-text-fill: #EFFFFF;
+}
+
+.filtro-reservas > .list-cell, .fecha-reservas > .text-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: #EFFFFF;
+    -fx-prompt-text-fill: #AAC0C3;
+}
+
+/*  Filas de las listas (las crean los controladores)  */
+.fila {
+    -fx-background-color: #0A4651;
+    -fx-background-radius: 12;
+    -fx-padding: 12;
+}
+
+/*  Etiquetas de estado  */
+.estado {
+    -fx-background-radius: 12;
+    -fx-padding: 7 10;
+}
+.estado-activa {
+    -fx-background-color: #176B45;
+    -fx-text-fill: #B8FFD8;
+}
+.estado-pendiente {
+    -fx-background-color: #75531A;
+    -fx-text-fill: #FFE0A0;
+}
+.estado-baja {
+    -fx-background-color: #702B32;
+    -fx-text-fill: #FFC2C7;
+}
+.estado-mantenimiento {
+    -fx-background-color: #75531A;
+    -fx-text-fill: #FFE0A0;
+}
+
+/*  Celdas del calendario: una por pista y hora  */
+.celda {
+    -fx-background-radius: 8;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 13px;
+}
+.celda-disponible {
+    -fx-background-color: #176B45;
+    -fx-text-fill: #B8FFD8;
+}
+.celda-ocupada {
+    -fx-background-color: #702B32;
+    -fx-text-fill: #FFC2C7;
+}
+.celda-mantenimiento {
+    -fx-background-color: #75531A;
+    -fx-text-fill: #FFE0A0;
+}
+
+/*  Botones de acción dentro de las filas  */
+.boton-accion {
+    -fx-background-radius: 8;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+.boton-editar {
+    -fx-background-color: #1FD6E0;
+    -fx-text-fill: #052B25;
+}
+.boton-aprobar {
+    -fx-background-color: #1FD6A0;
+    -fx-text-fill: #052B25;
+}
+.boton-baja {
+    -fx-background-color: #CC2629;
+    -fx-text-fill: white;
+}
+
+.scroll-transparente {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.boton-crear {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+}
+
+.panel-crear {
+    -fx-background-color: #0E9FAE;
+    -fx-background-radius: 10;
+    -fx-border-color: #1E8388;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+}
+
+
+.panel-registro {
+    -fx-background-color: #0A191E;
+    -fx-border-color: rgba(70,122,128,0.45);
+    -fx-border-width: 1;
+    -fx-border-radius: 28;
+    -fx-background-radius: 28;
+}
+
+.titulo-registro {
+    -fx-text-fill: #F4FAFA;
+    -fx-font-family: 'Inter';
+    -fx-font-weight: bold;
+    -fx-font-size: 36px;
+}
+
+.etiqueta-registro {
+    -fx-text-fill: #E1EDED;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 14px;
+}
+
+.banner-registro {
+    -fx-text-fill: #8EE2E6;
+    -fx-font-family: 'Inter';
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.campo-registro {
+    -fx-background-color: #0D2328;
+    -fx-border-color: #395C62;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 0 16;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 16px;
+    -fx-text-fill: #F4FAFA;
+    -fx-prompt-text-fill: #AAC0C3;
+}
+
+.campo-registro:focused {
+    -fx-border-color: #1FD6E0;
+    -fx-effect: dropshadow(gaussian, rgba(31,214,224,0.25), 10, 0, 0, 0);
+}
+
+.boton-registrar {
+    -fx-background-color: #8EE2E6;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-text-fill: #081E22;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 24, 0, 0, 10);
+}
+
+.boton-registrar:hover {
+    -fx-background-color: #A6F3F7;
+}
+
+.texto-login {
+    -fx-text-fill: #B1C8CA;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 14px;
+}
+
+.enlace-login {
+    -fx-text-fill: #8EE2E6;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-underline: true;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.mensaje-registro {
+    -fx-text-fill: #8EE2E6;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 13px;
+}
+
+
+.fondo-login {
+    -fx-background-color: linear-gradient(to right, #05080A 8%, #0B1A1E 56.72%, #0A2A2F 92%);
+}
+
+.panel-login {
+    -fx-background-color: #0A191E;
+    -fx-border-color: rgba(70,122,128,0.45);
+    -fx-border-width: 1;
+    -fx-background-radius: 28;
+    -fx-border-radius: 28;
+}
+
+.titulo-login {
+    -fx-text-fill: #EEFAF9;
+    -fx-font-family: 'Holtwood One SC';
+    -fx-font-size: 44px;
+}
+
+.subtitulo-login {
+    -fx-text-fill: #ADC7C9;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 20px;
+}
+
+.etiqueta-login {
+    -fx-text-fill: #E1EDED;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 14px;
+}
+
+.etiqueta-banner {
+    -fx-text-fill: #8EE2E6;
+    -fx-font-family: 'Inter';
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.titulo-formulario {
+    -fx-text-fill: #F4FAFA;
+    -fx-font-family: 'Inter';
+    -fx-font-weight: bold;
+    -fx-font-size: 36px;
+}
+
+.campo-login {
+    -fx-background-color: #0D2328;
+    -fx-border-color: #395C62;
+    -fx-border-width: 1;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-padding: 0 16;
+    -fx-text-fill: #E1EDED;
+    -fx-prompt-text-fill: #AAC0C3;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 16px;
+}
+
+.campo-login:focused {
+    -fx-border-color: #1FD6E0;
+    -fx-effect: dropshadow(gaussian, rgba(31,214,224,0.25), 10, 0, 0, 0);
+}
+
+.boton-login {
+    -fx-background-color: #8EE2E6;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-cursor: hand;
+    -fx-text-fill: #081E22;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 16px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 24, 0, 0, 10), dropshadow(gaussian, rgba(53,229,238,0.25), 24, 0, 0, 0);
+}
+
+.boton-login:hover {
+    -fx-background-color: #A6F3F7;
+}
+
+.boton-ojo {
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+}
+
+.texto-ayuda {
+    -fx-text-fill: #A4BDC0;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 13px;
+}
+
+.mensaje-error {
+    -fx-text-fill: #FF6B6B;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 13px;
+}
+
+.texto-registro {
+    -fx-text-fill: #B1C8CA;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 14px;
+}
+
+.enlace-registro {
+    -fx-underline: true;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+    -fx-text-fill: #8EE2E6;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 14px;
+}
+
+/* =====================================================================
+   Ventanas pequeñas (mantenimientos y confirmar), diseño de Figma
+   ===================================================================== */
+
+/* Marco de la ventana */
+.dialogo {
+    -fx-background-color: #0A4651;
+    -fx-background-radius: 20;
+    -fx-border-color: #32636D;
+    -fx-border-width: 1;
+    -fx-border-radius: 20;
+}
+
+/* Cabecera: título, subtítulo y la X */
+.dialogo-titulo {
+    -fx-font-family: 'Inter';
+    -fx-font-size: 24px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #FFFFFF;
+}
+.dialogo-subtitulo {
+    -fx-font-family: 'Inter';
+    -fx-font-size: 12px;
+    -fx-font-weight: 500;
+    -fx-text-fill: #B6F3F6;
+}
+.dialogo-cerrar {
+    -fx-background-color: transparent;
+    -fx-text-fill: #B5D4D8;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 24px;
+    -fx-padding: 0;
+    -fx-pref-width: 28;
+    -fx-pref-height: 28;
+    -fx-cursor: hand;
+}
+.dialogo-cerrar:hover {
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Campos del formulario */
+.dialogo-etiqueta {
+    -fx-font-family: 'Inter';
+    -fx-font-size: 13px;
+    -fx-font-weight: 500;
+    -fx-text-fill: #FFFFFF;
+}
+.dialogo-campo {
+    -fx-background-color: #155762;
+    -fx-background-radius: 10;
+    -fx-border-color: #37727B;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+    -fx-pref-height: 46;
+    -fx-padding: 0 14;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 14px;
+    -fx-text-fill: #FFFFFF;
+    -fx-prompt-text-fill: #B5D4D8;
+}
+.dialogo-campo:focused {
+    -fx-border-color: #B6F3F6;
+}
+/* DatePicker y ComboBox llevan dentro su propio texto y su flecha */
+.dialogo-campo .text-field,
+.dialogo-campo .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 14px;
+    -fx-text-fill: #FFFFFF;
+    -fx-prompt-text-fill: #B5D4D8;
+}
+.dialogo-campo .arrow-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0 0 0 8;
+}
+.dialogo-campo .arrow {
+    -fx-background-color: #B6F3F6;
+}
+
+/* Botones de abajo */
+.dialogo-boton-principal,
+.dialogo-boton-secundario,
+.dialogo-boton-peligro {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-pref-height: 48;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-cursor: hand;
+}
+.dialogo-boton-principal {
+    -fx-background-color: #B6F3F6;
+    -fx-text-fill: #0A4651;
+}
+.dialogo-boton-principal:hover {
+    -fx-background-color: #D2F9FB;
+}
+.dialogo-boton-secundario {
+    -fx-background-color: #155762;
+    -fx-border-color: #37727B;
+    -fx-border-width: 1;
+    -fx-text-fill: #B6F3F6;
+}
+.dialogo-boton-secundario:hover {
+    -fx-background-color: #1A6672;
+}
+.dialogo-boton-peligro {
+    -fx-background-color: #633C45;
+    -fx-text-fill: #FFB8BB;
+}
+.dialogo-boton-peligro:hover {
+    -fx-background-color: #774852;
+}
+
+/* Recuadro de aviso (por ejemplo "Bloqueo por mantenimiento") */
+.dialogo-aviso {
+    -fx-background-color: #124F5A;
+    -fx-background-radius: 10;
+    -fx-padding: 14 16;
+}
+.dialogo-aviso-titulo {
+    -fx-font-family: 'Inter';
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #B6F3F6;
+}
+.dialogo-texto {
+    -fx-font-family: 'Inter';
+    -fx-font-size: 13px;
+    -fx-text-fill: #B5D4D8;
+}
+.dialogo-nota {
+    -fx-font-family: 'Inter';
+    -fx-font-size: 12px;
+    -fx-text-fill: #B5D4D8;
+}
+
+/* Ventana de confirmar */
+.dialogo-pregunta {
+    -fx-font-family: 'Inter';
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #FFFFFF;
+}
+.dialogo-detalle {
+    -fx-font-family: 'Inter';
+    -fx-font-size: 14px;
+    -fx-text-fill: #B5D4D8;
+}
+
+/* Listado de mantenimientos */
+.dialogo-resumen {
+    -fx-font-family: 'Inter';
+    -fx-font-size: 13px;
+    -fx-font-weight: 500;
+    -fx-text-fill: #FFFFFF;
+}
+.dialogo-contador {
+    -fx-font-family: 'Inter';
+    -fx-font-size: 12px;
+    -fx-font-weight: 500;
+    -fx-text-fill: #B6F3F6;
+}
+.tarjeta-mantenimiento {
+    -fx-background-color: #124F5A;
+    -fx-background-radius: 10;
+    -fx-padding: 14 16;
+}
+.tarjeta-motivo {
+    -fx-font-family: 'Inter';
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #B6F3F6;
+}
+.tarjeta-fecha {
+    -fx-font-family: 'Inter';
+    -fx-font-size: 13px;
+    -fx-text-fill: #B5D4D8;
+}
+.tarjeta-editar,
+.tarjeta-quitar {
+    -fx-pref-width: 64;
+    -fx-pref-height: 32;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 0;
+    -fx-font-family: 'Inter';
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+    -fx-cursor: hand;
+}
+.tarjeta-editar {
+    -fx-background-color: transparent;
+    -fx-border-color: #B6F3F6;
+    -fx-border-width: 1;
+    -fx-text-fill: #B6F3F6;
+}
+.tarjeta-editar:hover {
+    -fx-background-color: #155762;
+}
+.tarjeta-quitar {
+    -fx-background-color: #633C45;
+    -fx-text-fill: #FFB8BB;
+}
+.tarjeta-quitar:hover {
+    -fx-background-color: #774852;
+}
+/* que el scroll de la lista no pinte fondo blanco */
+.scroll-transparente > .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Línea "Próximo mantenimiento" debajo del estado en la lista de pistas */
+.texto-proximo {
+    -fx-font-family: 'Inter';
+    -fx-font-size: 12px;
+    -fx-text-fill: #FFE0A0;
+}
+
+/* Lista que se despliega al elegir la hora (ComboBox): oscura como el resto de la ventana.
+   Sin esto hereda el texto blanco de la caja y se ve todo blanco */
+.dialogo-campo .list-view {
+    -fx-background-color: #155762;
+    -fx-background-radius: 10;
+    -fx-border-color: #37727B;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+    -fx-padding: 4;
+}
+.dialogo-campo .list-view .list-cell {
+    -fx-background-color: #155762;
+    -fx-background-radius: 6;
+    -fx-text-fill: #FFFFFF;
+    -fx-padding: 6 10;
+}
+.dialogo-campo .list-view .list-cell:hover {
+    -fx-background-color: #1E6B77;
+}
+.dialogo-campo .list-view .list-cell:filled:selected {
+    -fx-background-color: #B6F3F6;
+    -fx-text-fill: #0A4651;
+}
+.dialogo-campo .list-view .scroll-bar {
+    -fx-background-color: transparent;
+}
+.dialogo-campo .list-view .scroll-bar .thumb {
+    -fx-background-color: #37727B;
+    -fx-background-radius: 4;
+}
+.dialogo-campo .list-view .scroll-bar .increment-button,
+.dialogo-campo .list-view .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+.dialogo-campo .list-view .scroll-bar .increment-arrow,
+.dialogo-campo .list-view .scroll-bar .decrement-arrow {
+    -fx-padding: 0;
+    -fx-shape: none;
+}
+
+.editar-usuario {
+    -fx-background-color: #0A4651;
+    -fx-background-radius: 20;
+    -fx-border-color: #32636D;
+    -fx-border-radius: 20;
+    -fx-font-family: 'Inter';
+}
+
+.editar-usuario .dialogo-titulo {
+    -fx-min-height: 32;
+    -fx-pref-height: 32;
+    -fx-font-size: 24px;
+    -fx-font-weight: 600;
+    -fx-text-fill: white;
+}
+
+.editar-usuario .dialogo-subtitulo,
+.editar-usuario .dialogo-etiqueta,
+.editar-usuario .editar-usuario-dni {
+    -fx-pref-height: 20;
+}
+
+.editar-usuario .dialogo-subtitulo {
+    -fx-font-size: 12px;
+    -fx-text-fill: #B6F3F6;
+}
+
+.editar-usuario .dialogo-cerrar {
+    -fx-min-width: 28;
+    -fx-pref-width: 28;
+    -fx-pref-height: 28;
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+    -fx-text-fill: #B5D4D8;
+    -fx-font-size: 24px;
+    -fx-cursor: hand;
+}
+
+.editar-usuario .dialogo-etiqueta,
+.editar-usuario .editar-usuario-dni {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+}
+
+.editar-usuario .editar-usuario-dni-etiqueta {
+    -fx-text-fill: #B6F3F6;
+}
+
+.editar-usuario .editar-usuario-dni {
+    -fx-font-size: 14px;
+}
+
+.editar-usuario .dialogo-campo,
+.editar-usuario .dialogo-boton-secundario,
+.editar-usuario .dialogo-boton-principal {
+    -fx-background-insets: 0;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: transparent;
+    -fx-font-size: 14px;
+}
+
+.editar-usuario .dialogo-campo {
+    -fx-pref-height: 46;
+    -fx-background-color: #155762;
+    -fx-border-color: #37727B;
+    -fx-padding: 0 14;
+    -fx-text-fill: white;
+}
+
+.editar-usuario .dialogo-boton-secundario,
+.editar-usuario .dialogo-boton-principal {
+    -fx-pref-height: 48;
+    -fx-pref-width: 189;
+    -fx-font-weight: 600;
+    -fx-cursor: hand;
+}
+
+.editar-usuario .dialogo-boton-secundario {
+    -fx-background-color: #155762;
+    -fx-border-color: #37727B;
+    -fx-text-fill: #B6F3F6;
+}
+
+.editar-usuario .dialogo-boton-principal {
+    -fx-background-color: #B6F3F6;
+    -fx-text-fill: #0A4651;
+}
+
+.editar-usuario .dialogo-cerrar:hover {
+    -fx-text-fill: white;
+}
+
+.editar-usuario .dialogo-campo:focused,
+.editar-usuario .button:focused,
+.editar-usuario .dialogo-boton-secundario:hover {
+    -fx-border-color: #79CED5;
+}
+
+.editar-usuario .dialogo-boton-principal:hover {
+    -fx-background-color: #D0FAFC;
+}
+
+/*  Barra de scroll oscura en las listas (usuarios, pistas, reservas)  */
+.scroll-transparente .scroll-bar {
+    -fx-background-color: transparent;
+}
+.scroll-transparente .scroll-bar .track {
+    -fx-background-color: #0A3D46;
+    -fx-background-radius: 6;
+}
+.scroll-transparente .scroll-bar .thumb {
+    -fx-background-color: #37727B;
+    -fx-background-radius: 6;
+}
+.scroll-transparente .scroll-bar .increment-button,
+.scroll-transparente .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+.scroll-transparente .scroll-bar .increment-arrow,
+.scroll-transparente .scroll-bar .decrement-arrow {
+    -fx-shape: " ";
+    -fx-padding: 0;
+}
+
+/*  Calendario: botones ‹ Hoy › y mapa de pistas  */
+.boton-calendario {
+    -fx-background-color: #0E9FAE;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-min-height: 38;
+    -fx-min-width: 38;
+    -fx-cursor: hand;
+}
+.fecha-calendario {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+.titulo-seccion {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+.mapa-grupo {
+    -fx-text-fill: #8FB9BE;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+/* casillas de la tabla del calendario (con 15 horas son estrechas) */
+.celda-pequena {
+    -fx-font-size: 11px;
+}
+/* calendario pequeño del mes */
+.mes-titulo {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+.mes-flecha {
+    -fx-background-color: transparent;
+    -fx-text-fill: #B6F3F6;
+    -fx-font-size: 15px;
+    -fx-padding: 0 6;
+    -fx-cursor: hand;
+}
+.mes-letra {
+    -fx-text-fill: #8FB9BE;
+    -fx-font-size: 10px;
+}
+.mes-dia {
+    -fx-text-fill: #E6F4F5;
+    -fx-font-size: 12px;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+.mes-dia:hover {
+    -fx-background-color: #135966;
+}
+.mes-dia-elegido {
+    -fx-background-color: #B6F3F6;
+    -fx-text-fill: #0A4651;
+}
+.mes-dia-hoy {
+    -fx-font-weight: bold;
+    -fx-underline: true;
+}
+.leyenda-texto {
+    -fx-text-fill: #B6F3F6;
+    -fx-font-size: 12px;
+}
+/* botón "+ Nueva reserva" del calendario */
+.boton-nueva-reserva {
+    -fx-background-color: #B6F3F6;
+    -fx-text-fill: #0A4651;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 6 14;
+    -fx-cursor: hand;
+}
+.boton-nueva-reserva:hover {
+    -fx-background-color: #D0FAFC;
+}
+/* casillas libres que se pueden pulsar para reservar */
+.celda-reservable {
+    -fx-cursor: hand;
+}
+.celda-reservable:hover {
+    -fx-background-color: #2FA36B;
+}
+/* fotos del mapa de pistas: borde redondo y efecto al pasar el ratón */
+.foto-mapa {
+    -fx-border-color: #37727B;
+    -fx-border-width: 2;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-padding: 2;
+    -fx-cursor: hand;
+}
+.foto-mapa:hover {
+    -fx-border-color: #B6F3F6;
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+    -fx-effect: dropshadow(gaussian, rgba(182, 243, 246, 0.45), 14, 0, 0, 0);
+}
+/* recordatorios del socio debajo del calendario pequeño */
+.recordatorio {
+    -fx-text-fill: #E6F4F5;
+    -fx-font-size: 12px;
+    -fx-background-color: #0E3E47;
+    -fx-background-radius: 6;
+    -fx-padding: 5 8;
+}
+.recordatorio-cancelada {
+    -fx-text-fill: #FFC2C7;
+    -fx-font-size: 12px;
+    -fx-background-color: #4A2329;
+    -fx-background-radius: 6;
+    -fx-padding: 5 8;
+}
+/* avisos del admin: el amarillo es para lo que hay que atender, y todos se pueden pulsar */
+.recordatorio-aviso {
+    -fx-text-fill: #FFE0A0;
+    -fx-font-size: 12px;
+    -fx-background-color: #4A3A17;
+    -fx-background-radius: 6;
+    -fx-padding: 5 8;
+}
+.recordatorio-enlace {
+    -fx-cursor: hand;
+}
+.recordatorio-enlace:hover {
+    -fx-opacity: 0.8;
+}
